@@ -1,0 +1,51 @@
+[
+  {
+    "id": "32a9c8ea-82d6-49bc-916b-89b590879e76",
+    "mapId": "5d8254cc-586c-45ca-8886-093a98068863",
+    "x": 1362,
+    "y": 1019,
+    "title": "Goblin",
+    "category": "npc",
+    "color": "#3b82f6",
+    "notes": "",
+    "tags": [],
+    "images": [
+      "room-3-study_19x16.png"
+    ],
+    "visible": true,
+    "createdAt": "2026-02-18T02:02:14.155Z",
+    "updatedAt": "2026-02-18T02:02:14.155Z"
+  },
+  {
+    "id": "f7194715-4a31-48ea-9654-24292a820239",
+    "mapId": "5d8254cc-586c-45ca-8886-093a98068863",
+    "x": 2297,
+    "y": 1692,
+    "title": "magic wand",
+    "category": "loot",
+    "color": "#eab308",
+    "notes": "makes you die",
+    "tags": [
+      "hostile"
+    ],
+    "images": [],
+    "visible": true,
+    "createdAt": "2026-02-18T02:02:47.652Z",
+    "updatedAt": "2026-02-18T02:02:47.652Z"
+  },
+  {
+    "id": "506d7a0c-5a23-43d0-83fc-41ec97477717",
+    "mapId": "5d8254cc-586c-45ca-8886-093a98068863",
+    "x": 582,
+    "y": 1393,
+    "title": "trip wire",
+    "category": "trap",
+    "color": "#ef4444",
+    "notes": "cold",
+    "tags": [],
+    "images": [],
+    "visible": true,
+    "createdAt": "2026-02-18T02:03:04.103Z",
+    "updatedAt": "2026-02-18T02:03:04.103Z"
+  }
+]
